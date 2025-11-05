@@ -8,7 +8,6 @@ This skill enables Claude to automatically assist with FFXI private server devel
 
 - **Comprehensive documentation** (~164 KB) covering architecture, gameplay systems, database schema, networking, scripting, and utilities
 - **Complete reference codebase** access to LandSandBoat's C++20 and Lua implementation
-- **Code templates** for common development tasks
 - **Expert context** for building GM tools, APIs, and custom content
 
 When you mention FFXI, LandSandBoat, or related concepts, Claude automatically activates this skill and gains access to specialized knowledge.
@@ -32,13 +31,6 @@ Access to complete LandSandBoat source:
 - 297 zone implementations
 - 126+ SQL schema files
 - Python development tools
-
-### Code Templates
-
-Ready-to-use starting points:
-- NPC interaction scripts
-- Database query patterns
-- C++ module skeletons
 
 ## Installation
 
@@ -91,6 +83,7 @@ claude install landsandboat-ffxi
 Once installed, Claude automatically activates this skill when you mention:
 
 - "LandSandBoat"
+- "LSB"
 - "FFXI private server"
 - "Final Fantasy XI development"
 - Game mechanics (combat, quests, NPCs)
@@ -112,9 +105,9 @@ the database schema for character inventory...
 You: How do I script an NPC that starts a quest in LandSandBoat?
 
 Claude: [Activates landsandboat-ffxi skill]
-I'll show you the pattern for quest-giving NPCs. Here's a template based
-on the LandSandBoat scripting conventions...
-[Uses templates/ and docs/scripting.md]
+I'll show you the pattern for quest-giving NPCs based on LandSandBoat
+scripting conventions...
+[References docs/scripting.md and reference/scripts/zones/ examples]
 ```
 
 ```
@@ -141,10 +134,6 @@ landsandboat-skill/
 │   └── utilities.md
 ├── scripts/
 │   └── setup-reference.sh     # Clone LandSandBoat codebase
-├── templates/                  # Code templates
-│   ├── lua-npc-template.lua
-│   ├── db-query-examples.sql
-│   └── module-template.cpp
 └── reference/                  # LandSandBoat source (gitignored)
     ├── src/                   # C++20 source
     ├── scripts/               # Lua scripts
@@ -255,7 +244,6 @@ Contributions welcome! To improve this skill:
 2. Create a feature branch
 3. Make your changes:
    - Update documentation in `docs/`
-   - Add templates to `templates/`
    - Improve `SKILL.md` instructions
 4. Test with Claude Code
 5. Submit a pull request

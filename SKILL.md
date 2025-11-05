@@ -92,7 +92,6 @@ Examples:
 - `landsandboat-skill/docs/database.md` - Database schema reference
 - `landsandboat-skill/reference/src/map/zone.cpp` - Zone C++ implementation
 - `landsandboat-skill/reference/scripts/zones/` - Zone Lua scripts
-- `landsandboat-skill/templates/` - Code templates
 
 ## Working with This Skill
 
@@ -116,7 +115,6 @@ Examples:
 2. **Reference code**: Browse `reference/scripts/zones/` for real examples
 3. **Enumerations**: Check `reference/scripts/enum/` for game constants
 4. **Globals**: Review `reference/scripts/globals/` for shared functions
-5. **Templates**: Use `templates/lua-npc-template.lua` as starting point
 
 #### Understanding Game Mechanics
 
@@ -139,14 +137,6 @@ Examples:
 2. **Packet definitions**: Reference `reference/src/map/packets/` for C++ structures
 3. **IPC patterns**: Check `reference/src/common/ipc.h` for message types
 4. **Security**: Note that IPC is localhost-only, HTTP API disabled by default
-
-### Code Examples and Templates
-
-The `templates/` directory provides starting points:
-
-- `lua-npc-template.lua` - Basic NPC interaction script
-- `db-query-examples.sql` - Common database query patterns
-- `module-template.cpp` - C++ module skeleton
 
 ## Important Considerations
 
